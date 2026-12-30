@@ -4,7 +4,8 @@ Welcome to the source code for my **Futuristic Portfolio**! This repository host
 
 The design bridges the gap between hardware and software, utilizing an "antigravity" aesthetic, neon circuit-inspired animations, and a sleek dark theme.
 
-![Portfolio Preview](./assets/preview.png) *(Note: Add a screenshot of the portfolio here)*
+![Portfolio Preview](https://alentsiby.github.io/portfolio/)
+
 
 ---
 
